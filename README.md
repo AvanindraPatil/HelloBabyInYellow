@@ -1,9 +1,10 @@
+
 # Hello Baby in Yellow
 
 A mod for **Hello Neighbor** (Steam): the baby from *The Baby in Yellow* **replaces the Neighbor**, with his own look,
 moves, sounds and tricks. When he gets angry he turns into the monster.
 
-<!-- video / screenshots here -->
+<img width="2560" height="1440" alt="Screenshot (3983)" src="https://github.com/user-attachments/assets/9ba3887f-5ce6-4f3f-9b06-5b99b389b11c" />
 
 ## What's in it
 - The baby's own body, animations and sounds as the Neighbor, also in the films. Suspicious, his eyes turn red and he
